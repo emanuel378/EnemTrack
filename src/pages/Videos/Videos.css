@@ -1,0 +1,52 @@
+/* container geral */
+.videoenem {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* card */
+.cardVideo {
+  background: rgb(255, 255, 255);
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* efeito hover bonito */
+.cardVideo:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* título */
+.cardVideo h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #0d024c;
+}
+
+/* matéria */
+.cardVideo p {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #2563eb;
+}
+
+/* vídeo */
+.cardVideo iframe {
+  width: 100%;
+  height: 200px;
+  border-radius: 10px;
+  border: none;
+}
+* matéria */
+.cardVideo p span{
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #000101;
+}
